@@ -52,6 +52,8 @@
 - [NiceGUI for VS Code](https://marketplace.visualstudio.com/items?itemName=DaelonSuzuka.nicegui) - Editor language support for the NiceGUI framework, by Daelon Suzuka ([source](https://github.com/DaelonSuzuka/nicegui-vscode)).
 - [ngws](https://github.com/BlankAdventure/ngws) - A NiceGUI ↔ WebSerial bridge: a remote server reaches the browser client's own USB serial ports.
 - [NiceVibes](https://github.com/Alyxion/nice-vibes) - Guidance and rules for teaching AI agents to build NiceGUI applications well.
+- [niceview](https://github.com/clausgf/niceview) - Generates NiceGUI views from Pydantic and SQLModel models.
+- [nicegui-rdm](https://github.com/kleynjan/nicegui-rdm) - Reactive data management for NiceGUI.
 - [OpenRun](https://github.com/openrundev/openrun) - Declaratively deploy NiceGUI apps on a single node or Kubernetes; handles container builds, zero-downtime rolling deploys, OIDC/SAML access control with RBAC, and scale-to-zero.
 - [EasyOIDC](https://github.com/jpmanson/EasyOIDC) - OpenID Connect (OIDC) authentication with a dedicated NiceGUI integration (`pip install easyoidc[nicegui]`).
 - [nicegui-command-palette](https://github.com/DaelonSuzuka/nicegui-command-palette) - A VS Code/Sublime-style command palette you can embed in NiceGUI apps, by Daelon Suzuka.
