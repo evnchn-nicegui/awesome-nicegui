@@ -69,6 +69,7 @@
 - [nicegui-codemirror](https://github.com/volltin/nicegui-codemirror) - A CodeMirror-based code editor element for NiceGUI.
 - [nicegui-pdf](https://github.com/peerdavid/nicegui-pdf) - A pip-installable PDF viewer component (pdf.js) with two-way page and selected-text binding.
 - [nodegraph-editor-nicegui](https://github.com/123swk123/nodegraph-editor-nicegui) - A Vue-flow-based node-graph editor component for NiceGUI (⭐ 25).
+- [nicegui-plandalf](https://github.com/plandalf/nicegui-plandalf) - Elements for a Buy button, a checkout in the page and a deadline timer, using a Plandalf account.
 
 ## Starters & Templates
 
