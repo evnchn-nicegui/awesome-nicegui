@@ -76,6 +76,7 @@
 - [nicegui-fastapi-template](https://github.com/jaehyeon-kim/nicegui-fastapi-template) - Full-stack NiceGUI + FastAPI starter template.
 - [nicegui-tailwind-layout](https://github.com/EasyDevv/nicegui-tailwind-layout) - Responsive layout templates for NiceGUI apps.
 - [nicegui-template](https://github.com/zauberzeug/nicegui-template) - The official Copier scaffold for a basic NiceGUI project, by Zauberzeug.
+- [NiceGUI invoice match](https://github.com/primitivesystemsdev/examples/tree/main/python/nicegui_invoice) - A SQLite starter that saves a request, runs the calculation in a separate process and reopens the result after a server restart.
 
 ## Projects & Apps
 
